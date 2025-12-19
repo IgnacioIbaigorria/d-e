@@ -1,0 +1,32 @@
+DEBUG: Sensor 20 | Month 2025-08 | Range 2025-08-01 00:00:00-2025-08-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-09 | Range 2025-09-01 00:00:00-2025-09-30 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-10 | Range 2025-10-01 00:00:00-2025-10-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-11 | Range 2025-11-01 00:00:00-2025-11-30 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-12 | Range 2025-12-01 00:00:00-2025-12-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-08 | Range 2025-08-01 00:00:00-2025-08-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-09 | Range 2025-09-01 00:00:00-2025-09-30 23:59:59.999999999 | Found 34 alerts
+   -> Sample: 2025-09-22 14:30:09 - offline
+DEBUG: Sensor 20 | Month 2025-10 | Range 2025-10-01 00:00:00-2025-10-31 23:59:59.999999999 | Found 50 alerts
+   -> Sample: 2025-10-10 10:10:09 - range
+DEBUG: Sensor 20 | Month 2025-11 | Range 2025-11-01 00:00:00-2025-11-30 23:59:59.999999999 | Found 234 alerts
+   -> Sample: 2025-11-01 09:40:11 - range
+DEBUG: Sensor 20 | Month 2025-12 | Range 2025-12-01 00:00:00-2025-12-31 23:59:59.999999999 | Found 327 alerts
+   -> Sample: 2025-12-08 08:50:05 - other
+DEBUG: Sensor 20 | Month 2025-08 | Range 2025-08-01 00:00:00-2025-08-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-09 | Range 2025-09-01 00:00:00-2025-09-30 23:59:59.999999999 | Found 34 alerts
+   -> Sample: 2025-09-22 14:30:09 - offline
+DEBUG: Sensor 20 | Month 2025-10 | Range 2025-10-01 00:00:00-2025-10-31 23:59:59.999999999 | Found 50 alerts
+   -> Sample: 2025-10-10 10:10:09 - range
+DEBUG: Sensor 20 | Month 2025-11 | Range 2025-11-01 00:00:00-2025-11-30 23:59:59.999999999 | Found 234 alerts
+   -> Sample: 2025-11-01 09:40:11 - range
+DEBUG: Sensor 20 | Month 2025-12 | Range 2025-12-01 00:00:00-2025-12-31 23:59:59.999999999 | Found 327 alerts
+   -> Sample: 2025-12-08 08:50:05 - other
+DEBUG: Sensor 20 | Month 2025-08 | Range 2025-08-01 00:00:00-2025-08-31 23:59:59.999999999 | Found 0 alerts
+DEBUG: Sensor 20 | Month 2025-09 | Range 2025-09-01 00:00:00-2025-09-30 23:59:59.999999999 | Found 34 alerts
+   -> Sample: 2025-09-22 14:30:09 - offline
+DEBUG: Sensor 20 | Month 2025-10 | Range 2025-10-01 00:00:00-2025-10-31 23:59:59.999999999 | Found 50 alerts
+   -> Sample: 2025-10-10 10:10:09 - range
+DEBUG: Sensor 20 | Month 2025-11 | Range 2025-11-01 00:00:00-2025-11-30 23:59:59.999999999 | Found 234 alerts
+   -> Sample: 2025-11-01 09:40:11 - range
+DEBUG: Sensor 20 | Month 2025-12 | Range 2025-12-01 00:00:00-2025-12-31 23:59:59.999999999 | Found 327 alerts
+   -> Sample: 2025-12-08 08:50:05 - other

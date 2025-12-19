@@ -1,0 +1,7 @@
+sqlalchemy
+requests
+pandas
+fpdf
+matplotlib
+fastapi
+uvicorn
